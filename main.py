@@ -1,17 +1,17 @@
 """
-Survey Mobile Pro: Мобільна аплікація для опитування користувачів
-Точка входу у програму
+Survey Mobile Pro - Точка входу у застосунок (Entry Point).
 """
+# 1. Завантажуємо налаштування ДО імпорту Kivy (це обов'язкове правило архітектури)
+from config import setup_mobile_simulation
+setup_mobile_simulation()
 
-from src.app import create_app
-
+# 2. Імпортуємо головний клас застосунку
+from survey_app import SurveyMobileApp
 
 def main():
-    """Точка входу: запуск аплікації."""
-    app = create_app()
+    """Запуск життєвого циклу застосунку."""
+    app = SurveyMobileApp()
     app.run()
-
 
 if __name__ == "__main__":
     main()
-    
